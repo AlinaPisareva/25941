@@ -26,3 +26,9 @@ task_31/server
 task_31/client
 task_32/server
 task_32/client
+
+# Разрешить текстовые input-файлы без расширения
+!task_31/input1
+!task_31/input2
+!task_32/input1
+!task_32/input2
